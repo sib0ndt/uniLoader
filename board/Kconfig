@@ -159,6 +159,13 @@ menu "Device Support"
 		help
 		  Say Y if you want to include support for Samsung Galaxy A3 (2016)
 
+	config SAMSUNG_B2Q
+		bool "Support for Samsung Galaxy Z Flip 3 5G"
+		default n
+		depends on SM8350
+		help
+		  Say Y if you want to include support for Samsung Galaxy Z Flip 3 5G
+
 	config SAMSUNG_BEYOND1LTE
 		bool "Support for Samsung Galaxy S10"
 		default n
